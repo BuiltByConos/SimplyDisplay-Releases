@@ -53,7 +53,10 @@ See **[Releases](../../releases)** for what's new in each version.
 ---
 
 <p align="center">
-  <img src="images/builtbyconos-lockup-light.png" width="300" alt="Built by Conos">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/builtbyconos-lockup-dark.png">
+    <img src="images/builtbyconos-lockup-light.png" width="300" alt="Built by Conos">
+  </picture>
 </p>
 <p align="center"><sub>© 2026 BuiltByConos. All rights reserved. This repository holds only the public information page and
 release notes for SIMply disPLAY.</sub></p>
