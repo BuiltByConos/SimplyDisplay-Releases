@@ -26,11 +26,12 @@ that you just press **Launch Game**.
 - **Fine-tuning that makes sense:** every button and key moves the picture the way its arrow says, with a guided
   alignment that walks you through it on your own screens.
 - **Menus and in-game apps stay on your screens.** Apps that would open off-screen are moved back where you can grab them.
+- **Its own FPS counter** on your screens, for every game, with the game's frame limit as the target.
 - **Safe:** it never injects into or hooks a game (fine with anti-cheat) and never changes game program files. It edits
   the game's settings files only, after saving a backup. **Restore original** puts everything back.
 - **One-click launcher**, **settings export / import** (move to a new PC or version), and **automatic updates**.
 
-Supported now: **Assetto Corsa** (with Custom Shaders Patch). More games are planned.
+Supported now: **Assetto Corsa** (with Custom Shaders Patch) and **Assetto Corsa Competizione**. More games are planned.
 
 ## Screenshots
 
